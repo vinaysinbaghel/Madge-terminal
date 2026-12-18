@@ -1,4 +1,4 @@
-# MarketPulse (Phase 1)
+# Madge Terminal(Phase 1)
 
 Unified global financial market intelligence terminal consolidating NSE equities/indices, US stocks, commodities (Gold, Silver, WTI, Brent), forex (`USD/INR`, `EUR/USD`), and financial news.
 
