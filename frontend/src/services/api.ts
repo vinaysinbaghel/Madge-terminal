@@ -13,10 +13,10 @@ import type {
 } from "@/types/market";
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || "";
-const TOKEN_STORAGE_KEY = "marketpulse_jwt";
+const TOKEN_STORAGE_KEY = "madge_jwt";
 
 export function getStoredToken(): string | null {
-  return localStorage.getItem(TOKEN_STORAGE_KEY);
+  return localStorage.getItem(TOKEN_STORAGE_KEY) || localStorage.getItem("marketpulse_jwt");
 }
 
 export function setStoredToken(token: string | null): void {
@@ -24,6 +24,7 @@ export function setStoredToken(token: string | null): void {
     localStorage.setItem(TOKEN_STORAGE_KEY, token);
   } else {
     localStorage.removeItem(TOKEN_STORAGE_KEY);
+    localStorage.removeItem("marketpulse_jwt");
   }
 }
 

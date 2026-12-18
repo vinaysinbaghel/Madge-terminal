@@ -101,7 +101,7 @@ export function WatchlistPage({ onSelectInstrument }: WatchlistPageProps) {
         <div className="flex items-center gap-2">
           <Star className="h-5 w-5 text-terminal-accent" />
           <h2 className="text-base font-semibold text-slate-100">
-            {authMode === "login" ? "Sign in to Watchlists" : "Create MarketPulse Account"}
+            {authMode === "login" ? "Sign in to Watchlists" : "Create Madge Account"}
           </h2>
         </div>
         <p className="text-xs text-slate-400">

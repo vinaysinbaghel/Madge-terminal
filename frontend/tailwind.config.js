@@ -6,10 +6,12 @@ export default {
     extend: {
       colors: {
         terminal: {
-          bg: "#0b0f17",
-          panel: "#111827",
-          border: "#1f2937",
+          bg: "#070b12",
+          panel: "#0e1522",
+          elevated: "#131c2e",
+          border: "#1e293b",
           accent: "#38bdf8",
+          brand: "#f59e0b",
           up: "#22c55e",
           down: "#ef4444",
           warn: "#f59e0b",

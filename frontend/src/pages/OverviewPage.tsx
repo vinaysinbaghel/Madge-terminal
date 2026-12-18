@@ -24,7 +24,7 @@ function AssetCard({
   return (
     <button
       onClick={onClick}
-      className="text-left rounded-lg border border-terminal-border bg-terminal-panel p-3.5 hover:border-slate-500 transition-colors"
+      className="text-left rounded-lg border border-terminal-border bg-terminal-panel p-3.5 hover:border-amber-500/50 hover:bg-terminal-elevated transition-all"
     >
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
